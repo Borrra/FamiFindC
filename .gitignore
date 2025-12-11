@@ -1,0 +1,30 @@
+# Compiled object files
+*.o
+*.cbp
+*.layout
+
+# Compiled binary files
+*.exe
+*.out
+
+# Build directories
+/build/
+bin/
+obj/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Other potential files to ignore
+*.class
+*.jar
